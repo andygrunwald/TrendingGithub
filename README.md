@@ -1,5 +1,9 @@
 # [@TrendingGithub](https://twitter.com/TrendingGithub)
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** The bot can't start anymore, because X (formerly Twitter) [retired an API endpoint](https://docs.x.com/changelog) it needs.
+> To read trending repositories and developers from GitHub in Go, use the library behind this bot: [go-trending](https://github.com/andygrunwald/go-trending).
+
 [![Build Status](https://travis-ci.org/andygrunwald/TrendingGithub.svg?branch=master)](https://travis-ci.org/andygrunwald/TrendingGithub)
 [![GoDoc](https://godoc.org/github.com/andygrunwald/TrendingGithub?status.svg)](https://godoc.org/github.com/andygrunwald/TrendingGithub)
 [![Go Report Card](https://goreportcard.com/badge/github.com/andygrunwald/TrendingGithub)](https://goreportcard.com/report/github.com/andygrunwald/TrendingGithub)
